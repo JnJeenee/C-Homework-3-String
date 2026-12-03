@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug String.Allocations",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "/home/user/string-wsl/build/test_string",
+            "args": ["--gtest_filter=String.Allocations"],
+            "stopAtEntry": false,
+            "cwd": "/home/user/string-wsl",
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "/usr/bin/gdb"
+        }
+    ]
+}
