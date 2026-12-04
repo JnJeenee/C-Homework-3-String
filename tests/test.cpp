@@ -325,7 +325,7 @@ TEST(String, Allocations) {
   number_of_new = 0;
 
   std::ignore = s4.Substr(2, 5);
-  ASSERT_LE(number_of_new, 2) << "For substr you need only one allocation";
+  ASSERT_LE(number_of_new, 1) << "For substr you need only one allocation";
   number_of_new = 0;
 
   s4.Clear();
